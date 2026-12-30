@@ -10,6 +10,9 @@ on:
         required: true
         default: false
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
